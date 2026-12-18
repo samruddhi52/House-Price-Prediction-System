@@ -1,0 +1,3 @@
+model,MAE_lakhs,RMSE_lakhs,R2
+Extra Trees,30.493,95.085,0.6512
+Random Forest,31.633,96.251,0.6426
